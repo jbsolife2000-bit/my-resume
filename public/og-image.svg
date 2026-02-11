@@ -1,0 +1,6 @@
+﻿<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F172A"/>
+  <text x="600" y="300" font-family="Arial" font-size="72" font-weight="bold" fill="white" text-anchor="middle">Justin Oracion</text>
+  <text x="600" y="400" font-family="Arial" font-size="36" fill="#60A5FA" text-anchor="middle">Full Stack Developer</text>
+  <text x="600" y="500" font-family="Arial" font-size="24" fill="#94A3B8" text-anchor="middle">React · TypeScript · Tailwind CSS</text>
+</svg>
